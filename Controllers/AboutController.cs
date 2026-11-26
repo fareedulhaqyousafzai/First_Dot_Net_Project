@@ -8,10 +8,9 @@ namespace First_Dot_Net_Project.Controllers
         {
             return View();
         }
-       public string Display()
-        {
-            return "Hello, World!";
-        }
+    
+
+      
 
     }
 }

@@ -15,7 +15,11 @@ namespace First_Dot_Net_Project.Controllers
             return View();
         }
 
-       
+        // Yahan Display method add kar diya
+        public string Display()
+        {
+            return "Hello, World!";
+        }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
