@@ -14,17 +14,13 @@ namespace First_Dot_Net_Project.Controllers
         {
             return View();
         }
-
-        // Yahan Display method add kar diya
-        public string Display()
+        public IActionResult About()
         {
-            return "Hello, World!";
+            return View();
         }
-
-        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-        public IActionResult Error()
+        public IActionResult Contact()
         {
-            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+            return View();
         }
     }
 }
