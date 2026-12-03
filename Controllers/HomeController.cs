@@ -13,10 +13,15 @@ namespace First_Dot_Net_Project.Controllers
         public IActionResult Index()
 
         {
-            ViewData["MyData"] = "This is my data from the controller";
-            ViewData["MyData2"] = 10;
+            ViewData["Message"] = "Welcome!";
+            ViewData["MyNumber"] = +923306415111;
             ViewData["Time"] = DateTime.Now;
             ViewData["Students"] = new List<string> { "Fareed", "Khan", "Nazeer" };
+
+            ViewBag.Message = "Welcome!";
+            ViewBag.MyNumber = +923306415111;
+            ViewBag.Time = DateTime.Now;
+            ViewBag.Students = new List<string> { "Fareed", "Khan", "Nazeer" };
             return View();
         }
         public IActionResult About()

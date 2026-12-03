@@ -34,9 +34,9 @@
         </div>
     </section>
 </main>
-@ViewData["MyData"]
+@ViewData["Message"]
 <br />
-@ViewData["MyData2"]
+@ViewData["MyNumber"]
 <br />
 @ViewData["Time"]
 <br/>
@@ -44,3 +44,17 @@
 {
     <h1>@student</h1>
 }
+<section class="container">
+    <h2>Dynamic Data</h2>
+    <p>@ViewBag.Message</p>
+    <p>Phone: @ViewBag.MyNumber</p>
+    <p>Time: @ViewBag.Time</p>
+
+    @if (ViewBag.Students != null)
+    {
+        foreach (var student in ViewBag.Students)
+        {
+            <h3>@student</h3>
+        }
+    }
+</section>
