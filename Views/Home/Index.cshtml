@@ -1,8 +1,46 @@
 ﻿@{
     ViewData["Title"] = "Home Page";
+    
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
- 
-</div>
+<main>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Build Something Great Today</h1>
+            <p>A clean, responsive main section designed to highlight your core message and guide visitors to take action.</p>
+            <a href="#features" class="btn">Get Started</a>
+        </div>
+    </section>
+
+    <!-- Content / Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Our Core Services</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Fast Performance</h3>
+                    <p>Clean semantic HTML ensures quick load times and better search engine rankings.</p>
+                </article>
+                <article class="card">
+                    <h3>Responsive Design</h3>
+                    <p>Automatically adapts to look sharp on desktops, tablets, and mobile phones.</p>
+                </article>
+                <article class="card">
+                    <h3>Easy to Customize</h3>
+                    <p>Simple CSS classes let you swap colors, fonts, and layouts in seconds.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+@ViewData["MyData"]
+<br />
+@ViewData["MyData2"]
+<br />
+@ViewData["Time"]
+<br/>
+@foreach (var student in (List<string>)ViewData["Students"])
+{
+    <h1>@student</h1>
+}

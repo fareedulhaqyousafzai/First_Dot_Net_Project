@@ -1,0 +1,73 @@
+﻿@{
+    ViewData["Title"] = "Contact Us";
+  
+}
+
+<main>
+    <!-- Page Header Banner -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Koi sawal hai ya naya project shuru karna hai? Humein message bhejein.</p>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info Section -->
+    <section class="contact-section">
+        <div class="container contact-grid">
+            <!-- Left Side: Contact Form -->
+            <div class="contact-form-box">
+                <h2>Message Bhejein</h2>
+                <form action="#" method="POST" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Poora Naam</label>
+                        <input type="text" id="name" name="name" placeholder="Apna naam likhein" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Kis baare mein baat karni hai?" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Aapka Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Apni detail yahan likhein..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn submit-btn">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Right Side: Contact Details -->
+            <div class="contact-info-box">
+                <h2>Humse Rabta Karein</h2>
+                <p>Aap humse direct call, WhatsApp, ya email ke zariye bhi rabta kar sakte hain.</p>
+
+                <div class="info-item">
+                    <h4>Office Address</h4>
+                    <p>Main Shahrah-e-Faisal, Karachi, Pakistan</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>Phone / WhatsApp</h4>
+                    <p>+92 300 1234567</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>Email</h4>
+                    <p>info@mybrand.com</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>Working Hours</h4>
+                    <p>Monday - Saturday: 10:00 AM - 7:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
