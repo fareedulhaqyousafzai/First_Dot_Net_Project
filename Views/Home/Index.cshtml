@@ -1,10 +1,28 @@
-﻿@{
+﻿@model List<First_Dot_Net_Project.Models.StudentModel>
+@{
     ViewData["Title"] = "Home Page";
-
+  
 }
-<!--
+
 <main>
-   Hero Section
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Roll Number</th>
+            <th>Gender</th>
+            <th>Class</th>
+        </tr>
+
+        @foreach (var StudentData in Model)
+        {
+            <tr>
+                <td>@StudentData.Name</td>
+                <td>@StudentData.RollNumber</td>
+                <td>@StudentData.Gnder</td>
+                <td>@StudentData.Standerd</td>
+            </tr>
+        }
+    </table>
     <section class="hero">
         <div class="container">
             <h1>Build Something Great Today</h1>
@@ -34,12 +52,5 @@
         </div>
     </section>
 </main> 
+</section> 
 
-
-
-</section> -->
-@ViewData["VD"]
-<br />
-@ViewBag.VB
-<br />
-@TempData["TD"]
