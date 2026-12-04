@@ -13,24 +13,20 @@ namespace First_Dot_Net_Project.Controllers
         public IActionResult Index()
 
         {
-            ViewData["Message"] = "Welcome!";
-            ViewData["MyNumber"] = +923306415111;
-            ViewData["Time"] = DateTime.Now;
-            ViewData["Students"] = new List<string> { "Fareed", "Khan", "Nazeer" };
-
-            ViewBag.Message = "Welcome!";
-            ViewBag.MyNumber = +923306415111;
-            ViewBag.Time = DateTime.Now;
-            ViewBag.Students = new List<string> { "Fareed", "Khan", "Nazeer" };
+            ViewData["VD"] = "ViewData";
+            ViewBag.VB = "ViewBag";
+            TempData["TD"] = "TempData";
+            return View();
+        }
+        public IActionResult Contact()
+        {
+            
             return View();
         }
         public IActionResult About()
         {
             return View();
         }
-        public IActionResult Contact()
-        {
-            return View();
-        }
+      
     }
 }

@@ -1,10 +1,10 @@
 ﻿@{
     ViewData["Title"] = "Home Page";
-    
-}
 
+}
+<!--
 <main>
-    <!-- Hero Section -->
+   Hero Section
     <section class="hero">
         <div class="container">
             <h1>Build Something Great Today</h1>
@@ -13,7 +13,7 @@
         </div>
     </section>
 
-    <!-- Content / Features Section -->
+  
     <section id="features" class="features">
         <div class="container">
             <h2>Our Core Services</h2>
@@ -33,28 +33,13 @@
             </div>
         </div>
     </section>
-</main>
-@ViewData["Message"]
-<br />
-@ViewData["MyNumber"]
-<br />
-@ViewData["Time"]
-<br/>
-@foreach (var student in (List<string>)ViewData["Students"])
-{
-    <h1>@student</h1>
-}
-<section class="container">
-    <h2>Dynamic Data</h2>
-    <p>@ViewBag.Message</p>
-    <p>Phone: @ViewBag.MyNumber</p>
-    <p>Time: @ViewBag.Time</p>
+</main> 
 
-    @if (ViewBag.Students != null)
-    {
-        foreach (var student in ViewBag.Students)
-        {
-            <h3>@student</h3>
-        }
-    }
-</section>
+
+
+</section> -->
+@ViewData["VD"]
+<br />
+@ViewBag.VB
+<br />
+@TempData["TD"]
